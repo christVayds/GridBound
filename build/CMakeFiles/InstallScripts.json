@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/christian/Projects/GridBound/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
