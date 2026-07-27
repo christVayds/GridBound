@@ -1,5 +1,5 @@
-./build
-./build-web
-./build-linux
-./build-windows
-./build-mac
+/build
+/build-web
+/build-linux
+/build-windows
+/build-mac

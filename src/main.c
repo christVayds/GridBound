@@ -1,11 +1,13 @@
 /*
 *   Project name: GridBound 
-*   Author: Christian Vaydal
-*   Pixel-Artist: frankuwil
-*   SFX artis: Jake
-*   Music composer: Sol Roach
-*   Project Started: July 2026
+*   Author: Christian Vaydal / Yanji Games
 *
+*   Contrubutors:
+*     Pixel-Artist: frankuwil
+*     SFX artis: Jake
+*     Music composer: Sol Roach
+*
+*   Project Started: July 2026
 *   Style: 2D topdown puzzle game for the GMTK Game Jam 2026
 */
 
