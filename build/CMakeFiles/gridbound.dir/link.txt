@@ -1,1 +1,0 @@
-/usr/bin/cc -O3 -DNDEBUG -fsanitize=address -Wl,--dependency-file=CMakeFiles/gridbound.dir/link.d CMakeFiles/gridbound.dir/src/main.c.o CMakeFiles/gridbound.dir/src/scene.c.o CMakeFiles/gridbound.dir/src/game.c.o -o gridbound  /usr/lib/libraylib.so.6.0.0 -lm
