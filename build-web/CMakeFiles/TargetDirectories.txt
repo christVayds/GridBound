@@ -1,3 +1,0 @@
-/home/christian/Projects/GridBound/build-web/CMakeFiles/gridbound.dir
-/home/christian/Projects/GridBound/build-web/CMakeFiles/edit_cache.dir
-/home/christian/Projects/GridBound/build-web/CMakeFiles/rebuild_cache.dir
